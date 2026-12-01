@@ -1,0 +1,3 @@
+/home/wartulip/pcl_learning/build/CMakeFiles/test_pcl.dir
+/home/wartulip/pcl_learning/build/CMakeFiles/edit_cache.dir
+/home/wartulip/pcl_learning/build/CMakeFiles/rebuild_cache.dir
